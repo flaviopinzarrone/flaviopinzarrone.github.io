@@ -78,6 +78,8 @@ sections:
         - 🥇 **1st place** in the Speed Race — fastest lap time of the entire event
         - 🥈 **2nd place** in the Human vs AI challenge
         - 🥈 **2nd place** in the AI Multi-Drone race
+
+        [🔗 Read more](https://www.aetoswire.com/en/news/2601202652731)
         
         ## TII Racing wins A2RL AI Multi-Drone Race
         **April 2025** • A2RL
