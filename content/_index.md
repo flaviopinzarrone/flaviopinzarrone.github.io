@@ -69,6 +69,16 @@ sections:
     content:
       title: '🏆 Awards & Achievements'
       text: |-
+        ## TII Racing at A2RL 2026
+        **January 2026** • A2RL
+        
+        <img src="a2rl2026.png" alt="TII Racing A2RL 2026 drone and medals" style="width: 300px; height: auto; margin: 20px auto; display: block;">
+        
+        TII Racing competed in the A2RL 2026 Drone Racing series, achieving outstanding results:
+        - 🥇 **1st place** in the Speed Race — fastest lap time of the entire event
+        - 🥈 **2nd place** in the Human vs AI challenge
+        - 🥈 **2nd place** in the AI Multi-Drone race
+        
         ## TII Racing wins A2RL AI Multi-Drone Race
         **April 2025** • A2RL
         

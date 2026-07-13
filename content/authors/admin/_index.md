@@ -61,7 +61,15 @@ work:
     date_end: ''
     summary: |2-
       Collaboration with TII Drone Racing team for participating in the A2RL Drone Racing series
-      Achievments:
+
+      2026 A2RL achievements:
+
+        - 1st place in the Speed Race (fastest lap time of the entire event)
+        - 2nd place in the Human vs AI challenge
+        - 2nd place in the AI Multi-Drone race
+
+      2025 A2RL achievements:
+
         - 1st place in the AI Multi-Drone race
         - 2nd place in the AI Grand Challenge
   - position: Intern
@@ -123,6 +131,21 @@ languages:
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
+  - title: TII Racing wins A2RL 2026 Speed Race with fastest lap time of the event
+    date: '2026-01-01'
+    awarder: A2RL
+    summary: |
+      TII Racing set the fastest lap time of the entire A2RL 2026 event, winning the Speed Race.
+  - title: TII Racing 2nd place in A2RL 2026 Human vs AI challenge
+    date: '2026-01-01'
+    awarder: A2RL
+    summary: |
+      TII Racing achieved second place in the A2RL 2026 Human vs AI drone racing challenge.
+  - title: TII Racing 2nd place in A2RL 2026 AI Multi-Drone Race
+    date: '2026-01-01'
+    awarder: A2RL
+    summary: |
+      TII Racing achieved second place in the A2RL 2026 AI Multi-Drone race.
   - title: TII Racing wins A2RL AI Multi-Drone Race
     url: https://www.linkedin.com/posts/giovannipau_dcl-a2rl-abudhabi-ugcPost-7317805361963450369-ol1Y/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACuAqekBffFrohWWYYHffD2NvV_SXBKgFoQ
     date: '2025-04-12'
@@ -139,4 +162,4 @@ awards:
 
 ## About Me
 
-I’m an AI Research Engineer with a particular interest in autonomous systems and robotics. My research focuses mainly on applying machine learning solutions for onboard perception, control, and state estimation in autonomous robots. I’m currently collaborating with the TII Drone Racing Team, with whom I competed in the 2025 A2RL Drone Race — achieving 2nd place in the AI Grand Challenge and 1st place in the AI Multi-Drone Challenge.
+I’m an AI Research Engineer with a particular interest in autonomous systems and robotics. My research focuses mainly on applying machine learning solutions for onboard perception, control, and state estimation in autonomous robots. I’m currently collaborating with the TII Drone Racing Team, with whom I competed in the A2RL Drone Racing series. In 2025 we achieved 2nd place in the AI Grand Challenge and 1st place in the AI Multi-Drone Challenge. In 2026 we won the Speed Race by setting the fastest lap time of the entire event, and achieved 2nd place in both the Human vs AI and the AI Multi-Drone challenges.
